@@ -1,0 +1,7 @@
+{
+  "name": "ChoreMaster",
+  "description": "A neutral parent-child chore tracking app designed to reduce arguments through accountability and photo proof.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
